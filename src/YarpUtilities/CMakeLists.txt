@@ -9,7 +9,7 @@ if(FRAMEWORK_COMPILE_YarpUtilities)
     NAME                   YarpUtilities
     SOURCES                src/Helper.cpp
     PUBLIC_HEADERS         include/BipedalLocomotion/YarpUtilities/Helper.h include/BipedalLocomotion/YarpUtilities/Helper.tpp
-    PUBLIC_LINK_LIBRARIES  ${YARP_LIBRARIES} ${iDynTree_LIBRARIES} BipedalLocomotion::GenericContainer BipedalLocomotion::ParametersHandler BipedalLocomotion::TextLogging
+    PUBLIC_LINK_LIBRARIES  ${YARP_LIBRARIES} iDynTree::idyntree-core BipedalLocomotion::GenericContainer BipedalLocomotion::ParametersHandler BipedalLocomotion::TextLogging
     SUBDIRECTORIES         tests)
 
   add_bipedal_locomotion_yarp_thrift(
@@ -22,7 +22,7 @@ if(FRAMEWORK_COMPILE_YarpUtilities)
     SOURCES                src/VectorsCollectionServer.cpp src/VectorsCollectionClient.cpp
     PUBLIC_HEADERS         include/BipedalLocomotion/YarpUtilities/VectorsCollectionServer.h include/BipedalLocomotion/YarpUtilities/VectorsCollectionClient.h
     PUBLIC_LINK_LIBRARIES  ${YARP_LIBRARIES}
-                           ${iDynTree_LIBRARIES}
+                           iDynTree::idyntree-core
                            BipedalLocomotion::VectorsCollectionMsg
                            BipedalLocomotion::GenericContainer
                            BipedalLocomotion::ParametersHandler

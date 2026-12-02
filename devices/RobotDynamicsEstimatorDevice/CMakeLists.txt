@@ -9,7 +9,7 @@ if(FRAMEWORK_COMPILE_YarpImplementation AND FRAMEWORK_COMPILE_RobotDynamicsEstim
         TYPE BipedalLocomotion::RobotDynamicsEstimatorDevice
         SOURCES src/RobotDynamicsEstimatorDevice.cpp
         PUBLIC_HEADERS include/BipedalLocomotion/RobotDynamicsEstimatorDevice.h
-        PUBLIC_LINK_LIBRARIES ${YARP_LIBRARIES} ${iDynTree_LIBRARIES} BipedalLocomotion::YarpUtilities
+        PUBLIC_LINK_LIBRARIES ${YARP_LIBRARIES} iDynTree::idyntree-core iDynTree::idyntree-modelio iDynTree::idyntree-estimation iDynTree::idyntree-yarp BipedalLocomotion::YarpUtilities
         BipedalLocomotion::RobotInterfaceYarpImplementation
         BipedalLocomotion::ParametersHandlerYarpImplementation
         BipedalLocomotion::RobotDynamicsEstimator
