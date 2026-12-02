@@ -30,7 +30,7 @@ if(FRAMEWORK_COMPILE_JointTorqueControlDevice)
       onnxruntime::onnxruntime
       Eigen3::Eigen
       ${YARP_LIBRARIES}
-      ${iDynTree_LIBRARIES}
+      iDynTree::idyntree-estimation
       CONFIGURE_PACKAGE_NAME joint_torque_control_device)
 
 endif()
