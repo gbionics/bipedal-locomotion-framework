@@ -54,5 +54,7 @@ var classBipedalLocomotion_1_1RobotInterface_1_1ISensorBridge =
     [ "getMotorTemperatures", "classBipedalLocomotion_1_1RobotInterface_1_1ISensorBridge.html#a27442cebc43a2d0e81e75103f82990b0", null ],
     [ "getMotorTemperature", "classBipedalLocomotion_1_1RobotInterface_1_1ISensorBridge.html#a975c3d127759bf2a5a6a86eb17b54907", null ],
     [ "getJointControlModes", "classBipedalLocomotion_1_1RobotInterface_1_1ISensorBridge.html#a09ce1f824cb5c3591cfddfd643be7957", null ],
-    [ "getJointControlMode", "classBipedalLocomotion_1_1RobotInterface_1_1ISensorBridge.html#a9675f3f30c56c40014b1c8dfea8c5404", null ]
+    [ "getJointControlMode", "classBipedalLocomotion_1_1RobotInterface_1_1ISensorBridge.html#a9675f3f30c56c40014b1c8dfea8c5404", null ],
+    [ "getJointInteractionModes", "classBipedalLocomotion_1_1RobotInterface_1_1ISensorBridge.html#a2f91e8a1d863004e1e623f26461fd049", null ],
+    [ "getJointInteractionMode", "classBipedalLocomotion_1_1RobotInterface_1_1ISensorBridge.html#ae58eb762cb1af71115176eeca777659d", null ]
 ];

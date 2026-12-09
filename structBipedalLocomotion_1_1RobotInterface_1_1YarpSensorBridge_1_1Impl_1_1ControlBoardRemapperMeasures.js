@@ -30,5 +30,9 @@ var structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1Con
     [ "jointControlModesUnordered", "structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1ControlBoardRemapperMeasures.html#a2b2eff6520d5b373bddfc18bc1f53ae1", null ],
     [ "jointControlModesValid", "structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1ControlBoardRemapperMeasures.html#a021e21a8c200602402ee9a39f251f3b6", null ],
     [ "jointControlModesErrorLogged", "structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1ControlBoardRemapperMeasures.html#a19b7b4a1a506d91e5560257d63b76171", null ],
+    [ "jointInteractionModes", "structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1ControlBoardRemapperMeasures.html#adeec9d1afc1f8b1c5ccb3fa7205009d2", null ],
+    [ "jointInteractionModesUnordered", "structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1ControlBoardRemapperMeasures.html#a9e7c0e65d1e2941bfe65ea82eac9f157", null ],
+    [ "jointInteractionModesValid", "structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1ControlBoardRemapperMeasures.html#a391978f23e9c37f3c718a634bf06a894", null ],
+    [ "jointInteractionModesErrorLogged", "structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1ControlBoardRemapperMeasures.html#a53cec76b1ba0b5496d0d500fadc154d7", null ],
     [ "receivedTimeInSeconds", "structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1ControlBoardRemapperMeasures.html#af6a0903af92a02bfd8cce4b700e7b98f", null ]
 ];

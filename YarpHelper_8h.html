@@ -116,9 +116,11 @@ $(document).ready(function(){initNavTree('YarpHelper_8h.html',''); initResizable
 <div class="textblock"><code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
 <code>#include &lt;yarp/conf/numeric.h&gt;</code><br />
+<code>#include &lt;yarp/dev/IInteractionMode.h&gt;</code><br />
 <code>#include &lt;yarp/dev/PolyDriver.h&gt;</code><br />
 <code>#include &lt;<a class="el" href="IParametersHandler_8h.html">BipedalLocomotion/ParametersHandler/IParametersHandler.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="ControlMode_8h.html">BipedalLocomotion/RobotInterface/ControlMode.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="InteractionMode_8h.html">BipedalLocomotion/RobotInterface/InteractionMode.h</a>&gt;</code><br />
 <code>#include &lt;yarp/dev/PolyDriverList.h&gt;</code><br />
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
@@ -164,6 +166,12 @@ Functions</h2></td></tr>
 <tr class="memitem:aba188e4fef924bede2a0da8e19952092"><td class="memItemLeft" align="right" valign="top">yarp::conf::vocab32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="YarpHelper_8h.html#aba188e4fef924bede2a0da8e19952092">BipedalLocomotion::RobotInterface::toYarpControlMode</a> (<a class="el" href="ControlMode_8h.html#a8dc067a557a734ecd2ebba68a1188f82">ControlMode</a> controlMode)</td></tr>
 <tr class="memdesc:aba188e4fef924bede2a0da8e19952092"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a ControlMode into a YARP control mode (VOCAB_CM_*).  <a href="YarpHelper_8h.html#aba188e4fef924bede2a0da8e19952092">More...</a><br /></td></tr>
 <tr class="separator:aba188e4fef924bede2a0da8e19952092"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae5572912b9946173cdfcad4dbee1652e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="InteractionMode_8h.html#a578430ea8ef439aa8f8d50d09c9276ca">InteractionMode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="YarpHelper_8h.html#ae5572912b9946173cdfcad4dbee1652e">BipedalLocomotion::RobotInterface::fromYarpInteractionMode</a> (yarp::dev::InteractionModeEnum interactionMode)</td></tr>
+<tr class="memdesc:ae5572912b9946173cdfcad4dbee1652e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a YARP interaction mode (VOCAB_IM_*) into an InteractionMode.  <a href="YarpHelper_8h.html#ae5572912b9946173cdfcad4dbee1652e">More...</a><br /></td></tr>
+<tr class="separator:ae5572912b9946173cdfcad4dbee1652e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d52d444021de78d9f20e3eebffe7362"><td class="memItemLeft" align="right" valign="top">yarp::dev::InteractionModeEnum&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="YarpHelper_8h.html#a3d52d444021de78d9f20e3eebffe7362">BipedalLocomotion::RobotInterface::toYarpInteractionMode</a> (<a class="el" href="InteractionMode_8h.html#a578430ea8ef439aa8f8d50d09c9276ca">InteractionMode</a> interactionMode)</td></tr>
+<tr class="memdesc:a3d52d444021de78d9f20e3eebffe7362"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert an InteractionMode into a YARP interaction mode (VOCAB_IM_*).  <a href="YarpHelper_8h.html#a3d52d444021de78d9f20e3eebffe7362">More...</a><br /></td></tr>
+<tr class="separator:a3d52d444021de78d9f20e3eebffe7362"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><dl class="section author"><dt>Authors</dt><dd>Giulio Romualdi </dd></dl>
@@ -610,6 +618,60 @@ The <code>RGBDSensorClient</code> device is implement in <a href="https://yarp.i
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The corresponding YARP control mode, VOCAB_CM_UNKNOWN for ControlMode::Unknown. </dd></dl>
+
+</div>
+</div>
+<a id="ae5572912b9946173cdfcad4dbee1652e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5572912b9946173cdfcad4dbee1652e">&#9670;&nbsp;</a></span>fromYarpInteractionMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="InteractionMode_8h.html#a578430ea8ef439aa8f8d50d09c9276ca">InteractionMode</a> BipedalLocomotion::RobotInterface::fromYarpInteractionMode </td>
+          <td>(</td>
+          <td class="paramtype">yarp::dev::InteractionModeEnum&#160;</td>
+          <td class="paramname"><em>interactionMode</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Convert a YARP interaction mode (VOCAB_IM_*) into an InteractionMode. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">interactionMode</td><td>YARP interaction mode. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The corresponding InteractionMode, InteractionMode::Unknown if the YARP interaction mode is not supported. </dd></dl>
+
+</div>
+</div>
+<a id="a3d52d444021de78d9f20e3eebffe7362"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d52d444021de78d9f20e3eebffe7362">&#9670;&nbsp;</a></span>toYarpInteractionMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">yarp::dev::InteractionModeEnum BipedalLocomotion::RobotInterface::toYarpInteractionMode </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="InteractionMode_8h.html#a578430ea8ef439aa8f8d50d09c9276ca">InteractionMode</a>&#160;</td>
+          <td class="paramname"><em>interactionMode</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Convert an InteractionMode into a YARP interaction mode (VOCAB_IM_*). </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">interactionMode</td><td>interaction mode. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The corresponding YARP interaction mode, VOCAB_IM_UNKNOWN for InteractionMode::Unknown. </dd></dl>
 
 </div>
 </div>

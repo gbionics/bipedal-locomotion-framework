@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['jointtype_3258',['JointType',['../JointType_8h.html#a8f819ea6be000a2661aed417ea33e47f',1,'BipedalLocomotion::RobotInterface']]]
+  ['interactionmode_3279',['InteractionMode',['../InteractionMode_8h.html#a578430ea8ef439aa8f8d50d09c9276ca',1,'BipedalLocomotion::RobotInterface']]]
 ];

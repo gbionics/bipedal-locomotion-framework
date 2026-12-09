@@ -263,6 +263,12 @@ const std::vector&lt; std::string &gt; &amp;&#160;</td><td class="memItemRight" 
 <tr class="memitem:abe38169e25ce35146c03e586bc501caf"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge.html#abe38169e25ce35146c03e586bc501caf">getJointControlMode</a> (const std::string &amp;jointName, <a class="el" href="ControlMode_8h.html#a8dc067a557a734ecd2ebba68a1188f82">ControlMode</a> &amp;controlMode, OptionalDoubleRef receiveTimeInSeconds={}) final</td></tr>
 <tr class="memdesc:abe38169e25ce35146c03e586bc501caf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the control mode of a joint.  <a href="classBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge.html#abe38169e25ce35146c03e586bc501caf">More...</a><br /></td></tr>
 <tr class="separator:abe38169e25ce35146c03e586bc501caf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a766504a4161507c0b35d8c9d57b31e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge.html#a8a766504a4161507c0b35d8c9d57b31e">getJointInteractionModes</a> (std::vector&lt; <a class="el" href="InteractionMode_8h.html#a578430ea8ef439aa8f8d50d09c9276ca">InteractionMode</a> &gt; &amp;interactionModes, OptionalDoubleRef receiveTimeInSeconds={}) final</td></tr>
+<tr class="memdesc:a8a766504a4161507c0b35d8c9d57b31e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get cached interaction modes in the configured joint order.  <a href="classBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge.html#a8a766504a4161507c0b35d8c9d57b31e">More...</a><br /></td></tr>
+<tr class="separator:a8a766504a4161507c0b35d8c9d57b31e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c7dc4f3efb29379f18a8a687f307657"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge.html#a1c7dc4f3efb29379f18a8a687f307657">getJointInteractionMode</a> (const std::string &amp;jointName, <a class="el" href="InteractionMode_8h.html#a578430ea8ef439aa8f8d50d09c9276ca">InteractionMode</a> &amp;interactionMode, OptionalDoubleRef receiveTimeInSeconds={}) final</td></tr>
+<tr class="memdesc:a1c7dc4f3efb29379f18a8a687f307657"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the cached interaction mode of a joint.  <a href="classBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge.html#a1c7dc4f3efb29379f18a8a687f307657">More...</a><br /></td></tr>
+<tr class="separator:a1c7dc4f3efb29379f18a8a687f307657"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac592ef0e4b5ec65d65181f67c45b4fec"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge.html#ac592ef0e4b5ec65d65181f67c45b4fec">getMotorPWM</a> (const std::string &amp;jointName, double &amp;motorPWM, OptionalDoubleRef receiveTimeInSeconds={}) final</td></tr>
 <tr class="memdesc:ac592ef0e4b5ec65d65181f67c45b4fec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get motor PWM.  <a href="classBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge.html#ac592ef0e4b5ec65d65181f67c45b4fec">More...</a><br /></td></tr>
 <tr class="separator:ac592ef0e4b5ec65d65181f67c45b4fec"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -480,34 +486,36 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>Output</b> = _Output
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">stream_joint_control_modes   </td><td class="markdownTableBodyCenter">boolean   </td><td class="markdownTableBodyCenter">Flag to activate the reading of the joint control modes through the IControlMode interface of the remapped control board. It requires <code>stream_joint_states</code>. Default false    </td></tr>
 <tr class="markdownTableRowOdd">
+<td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">stream_joint_interaction_modes   </td><td class="markdownTableBodyCenter">boolean   </td><td class="markdownTableBodyCenter">Flag to read joint interaction modes through IInteractionMode. Requires <code>stream_joint_states</code>. Default false    </td></tr>
+<tr class="markdownTableRowEven">
 <td class="markdownTableBodyCenter">RemoteControlBoardRemapper   </td><td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">Expects only one remapped remotecontrolboard device attached to it, if there multiple remote control boards, then use a remapper to create a single remotecontrolboard    </td></tr>
-<tr class="markdownTableRowEven">
+<tr class="markdownTableRowOdd">
 <td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">joints_list   </td><td class="markdownTableBodyCenter">vector of strings   </td><td class="markdownTableBodyCenter">This parameter is <b>optional</b>. The joints list used to open the remote control board remapper. If the list is not passed, the order of the joint stored in the PolyDriver is used    </td></tr>
-<tr class="markdownTableRowOdd">
+<tr class="markdownTableRowEven">
 <td class="markdownTableBodyCenter">InertialSensors   </td><td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">Expects inertials to be opened as a part of the multiple analog sensors remapper ("multipleanalogsensorsremapper"). If the group is not provided, all the sensors of the first attached device exposing each interface are used    </td></tr>
-<tr class="markdownTableRowEven">
+<tr class="markdownTableRowOdd">
 <td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">gyroscopes_list   </td><td class="markdownTableBodyCenter">vector of strings   </td><td class="markdownTableBodyCenter">list of the names of devices opened with ThreeAxisGyroscope interface remapped through the "multipleanalogsensorsremapper" interfaces and having a channel dimension of 3    </td></tr>
-<tr class="markdownTableRowOdd">
+<tr class="markdownTableRowEven">
 <td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">accelerometers_list   </td><td class="markdownTableBodyCenter">vector of strings   </td><td class="markdownTableBodyCenter">list of the names of devices opened with ThreeAxisLinearAccelerometers interface remapped through the "multipleanalogsensorsremapper" interfaces and having a channel dimension of 3    </td></tr>
-<tr class="markdownTableRowEven">
+<tr class="markdownTableRowOdd">
 <td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">orientation_sensors_list   </td><td class="markdownTableBodyCenter">vector of strings   </td><td class="markdownTableBodyCenter">list of the names of devices opened with OrientationSensors interface remapped through the "multipleanalogsensorsremapper" interfaces and having a channel dimension of 3    </td></tr>
-<tr class="markdownTableRowOdd">
+<tr class="markdownTableRowEven">
 <td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">magnetometers_list   </td><td class="markdownTableBodyCenter">vector of strings   </td><td class="markdownTableBodyCenter">list of the names of devices opened with ThreeAxisMagnetometer interface remapped through the "multipleanalogsensorsremapper" interfaces and having a channel dimension of 3    </td></tr>
-<tr class="markdownTableRowEven">
+<tr class="markdownTableRowOdd">
 <td class="markdownTableBodyCenter">CartesianWrenches   </td><td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">Expects the devices wrapping the cartesian wrenches ports to be opened as "genericSensorClient" device and have a channel dimension of 6    </td></tr>
-<tr class="markdownTableRowOdd">
+<tr class="markdownTableRowEven">
 <td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">cartesian_wrenches_list   </td><td class="markdownTableBodyCenter">vector of strings   </td><td class="markdownTableBodyCenter">list of the names of devices opened as genericSensorClient device and having a channel dimension of 6    </td></tr>
-<tr class="markdownTableRowEven">
+<tr class="markdownTableRowOdd">
 <td class="markdownTableBodyCenter">SixAxisForceTorqueSensors   </td><td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">Expects the Six axis FT sensors to be opened with SixAxisForceTorqueSensors interface remapped through multiple analog sensors remapper ("multipleanalogsensorsremapper")    </td></tr>
-<tr class="markdownTableRowOdd">
+<tr class="markdownTableRowEven">
 <td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">sixaxis_forcetorque_sensors_list   </td><td class="markdownTableBodyCenter">vector of strings   </td><td class="markdownTableBodyCenter">list of six axis FT sensors    </td></tr>
-<tr class="markdownTableRowEven">
+<tr class="markdownTableRowOdd">
 <td class="markdownTableBodyCenter">TemperatureSensors   </td><td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">Expects the temperature sensors to be opened with TemperatureSensors interface remapped through multiple analog sensors remapper    </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">temperature_sensors_list   </td><td class="markdownTableBodyCenter">vector of strings   </td><td class="markdownTableBodyCenter">list containing the devices opened with TemperatureSensors interface    </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyCenter">Batteries   </td><td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">Expects the batteries to be opened with the IBattery interface. If the group is not provided, all the attached devices exposing the IBattery interface are used    </td></tr>
+<td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">temperature_sensors_list   </td><td class="markdownTableBodyCenter">vector of strings   </td><td class="markdownTableBodyCenter">list containing the devices opened with TemperatureSensors interface    </td></tr>
 <tr class="markdownTableRowOdd">
+<td class="markdownTableBodyCenter">Batteries   </td><td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">Expects the batteries to be opened with the IBattery interface. If the group is not provided, all the attached devices exposing the IBattery interface are used    </td></tr>
+<tr class="markdownTableRowEven">
 <td class="markdownTableBodyCenter"></td><td class="markdownTableBodyCenter">batteries_list   </td><td class="markdownTableBodyCenter">vector of strings   </td><td class="markdownTableBodyCenter">list containing the names of the attached devices exposing the IBattery interface   </td></tr>
 </table>
 </div><h2 class="groupheader">Member Function Documentation</h2>
@@ -2082,6 +2090,109 @@ With a network client (e.g. remotecontrolboardremapper) the control modes are re
 <dl class="section return"><dt>Returns</dt><dd>true/false in case of success/failure. False is also returned if the control modes could not be read in the last call of <a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge.html#af075090fb2b9195ddb06ebd25f108147" title="Advance the internal state.">advance()</a>. </dd></dl>
 
 <p>Reimplemented from <a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1ISensorBridge.html#a9675f3f30c56c40014b1c8dfea8c5404">BipedalLocomotion::RobotInterface::ISensorBridge</a>.</p>
+
+</div>
+</div>
+<a id="a8a766504a4161507c0b35d8c9d57b31e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a766504a4161507c0b35d8c9d57b31e">&#9670;&nbsp;</a></span>getJointInteractionModes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool YarpSensorBridge::getJointInteractionModes </td>
+          <td>(</td>
+          <td class="paramtype">std::vector&lt; <a class="el" href="InteractionMode_8h.html#a578430ea8ef439aa8f8d50d09c9276ca">InteractionMode</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>interactionModes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">OptionalDoubleRef&#160;</td>
+          <td class="paramname"><em>receiveTimeInSeconds</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">final</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get cached interaction modes in the configured joint order. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">interactionModes</td><td>interaction mode of each joint. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">receiveTimeInSeconds</td><td>time at which the measurement was received. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>False if the stream is disabled or the last read failed. </dd></dl>
+
+<p>Reimplemented from <a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1ISensorBridge.html#a2f91e8a1d863004e1e623f26461fd049">BipedalLocomotion::RobotInterface::ISensorBridge</a>.</p>
+
+</div>
+</div>
+<a id="a1c7dc4f3efb29379f18a8a687f307657"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c7dc4f3efb29379f18a8a687f307657">&#9670;&nbsp;</a></span>getJointInteractionMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool YarpSensorBridge::getJointInteractionMode </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>jointName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="InteractionMode_8h.html#a578430ea8ef439aa8f8d50d09c9276ca">InteractionMode</a> &amp;&#160;</td>
+          <td class="paramname"><em>interactionMode</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">OptionalDoubleRef&#160;</td>
+          <td class="paramname"><em>receiveTimeInSeconds</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">final</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the cached interaction mode of a joint. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">jointName</td><td>name of the joint. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">interactionMode</td><td>interaction mode of the joint. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">receiveTimeInSeconds</td><td>time at which the measurement was received. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>False if the joint is unknown, the stream is disabled, or the last read failed. </dd></dl>
+
+<p>Reimplemented from <a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1ISensorBridge.html#ae58eb762cb1af71115176eeca777659d">BipedalLocomotion::RobotInterface::ISensorBridge</a>.</p>
 
 </div>
 </div>

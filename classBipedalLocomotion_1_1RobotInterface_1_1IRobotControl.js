@@ -17,6 +17,10 @@ var classBipedalLocomotion_1_1RobotInterface_1_1IRobotControl =
     [ "setControlMode", "classBipedalLocomotion_1_1RobotInterface_1_1IRobotControl.html#ac2f09ddca66190e077c8cf4cd6020f0f", null ],
     [ "setControlModeAsync", "classBipedalLocomotion_1_1RobotInterface_1_1IRobotControl.html#aa6db35e943744d25c907f9f79bb819df", null ],
     [ "setControlModeAsync", "classBipedalLocomotion_1_1RobotInterface_1_1IRobotControl.html#a3053938aa5a5db24ac068e4f700a236c", null ],
+    [ "setInteractionMode", "classBipedalLocomotion_1_1RobotInterface_1_1IRobotControl.html#a0476feed3e71e57f4b0f42ecac601c02", null ],
+    [ "setInteractionMode", "classBipedalLocomotion_1_1RobotInterface_1_1IRobotControl.html#adc38b1198470b03ee2334d58719f34a9", null ],
+    [ "setInteractionMode", "classBipedalLocomotion_1_1RobotInterface_1_1IRobotControl.html#a706869607df14fc26dd48dde05b264ce", null ],
+    [ "setInteractionMode", "classBipedalLocomotion_1_1RobotInterface_1_1IRobotControl.html#aaf4eddda3310ccd62c2dcbe7d7516357", null ],
     [ "getJointList", "classBipedalLocomotion_1_1RobotInterface_1_1IRobotControl.html#a039679ebcb7f4317aebdc1218410639c", null ],
     [ "getJointLimits", "classBipedalLocomotion_1_1RobotInterface_1_1IRobotControl.html#a1f5f1736e87cbabbd05766c95457386c", null ],
     [ "isValid", "classBipedalLocomotion_1_1RobotInterface_1_1IRobotControl.html#af76dce642b0d3e6a2e54c5a82da8061b", null ]

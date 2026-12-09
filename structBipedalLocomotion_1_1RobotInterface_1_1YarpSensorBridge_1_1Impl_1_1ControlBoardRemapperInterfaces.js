@@ -8,5 +8,6 @@ var structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1Con
     [ "motor", "structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1ControlBoardRemapperInterfaces.html#ade5253432d5f202665e7f223bb044807", null ],
     [ "pids", "structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1ControlBoardRemapperInterfaces.html#a038ab72099605364ce5aa474ddaa5770", null ],
     [ "amp", "structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1ControlBoardRemapperInterfaces.html#a6049afc295d0c40f20eb0de8482e8d4e", null ],
-    [ "controlMode", "structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1ControlBoardRemapperInterfaces.html#a9e0f7b60c6cd3563e1d1ffa37a8507a9", null ]
+    [ "controlMode", "structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1ControlBoardRemapperInterfaces.html#a9e0f7b60c6cd3563e1d1ffa37a8507a9", null ],
+    [ "interactionMode", "structBipedalLocomotion_1_1RobotInterface_1_1YarpSensorBridge_1_1Impl_1_1ControlBoardRemapperInterfaces.html#a181151865b85a3d2df6ada862c1bf4b9", null ]
 ];

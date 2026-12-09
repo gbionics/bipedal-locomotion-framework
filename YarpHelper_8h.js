@@ -10,5 +10,7 @@ var YarpHelper_8h =
     [ "constructRDGBSensorClient", "YarpHelper_8h.html#a90efd8763c28720edded7499b94b9753", null ],
     [ "constructBatteryClient", "YarpHelper_8h.html#ab9e4417668007269fe7388bcd88f63c4", null ],
     [ "fromYarpControlMode", "YarpHelper_8h.html#ab1bd2a252e3849515a8e7008b615e1fb", null ],
-    [ "toYarpControlMode", "YarpHelper_8h.html#aba188e4fef924bede2a0da8e19952092", null ]
+    [ "toYarpControlMode", "YarpHelper_8h.html#aba188e4fef924bede2a0da8e19952092", null ],
+    [ "fromYarpInteractionMode", "YarpHelper_8h.html#ae5572912b9946173cdfcad4dbee1652e", null ],
+    [ "toYarpInteractionMode", "YarpHelper_8h.html#a3d52d444021de78d9f20e3eebffe7362", null ]
 ];

@@ -353,6 +353,11 @@ var namespaceBipedalLocomotion =
         [ "HardwareFault", "ControlMode_8h.html#a8dc067a557a734ecd2ebba68a1188f82a5244c8608d582d05f15f03dcab8ca91b", null ],
         [ "Unknown", "ControlMode_8h.html#a8dc067a557a734ecd2ebba68a1188f82a88183b946cc5f0e8c96b2e66e1c74a7e", null ]
       ] ],
+      [ "InteractionMode", "InteractionMode_8h.html#a578430ea8ef439aa8f8d50d09c9276ca", [
+        [ "Stiff", "InteractionMode_8h.html#a578430ea8ef439aa8f8d50d09c9276caa6d26a2e514c0df563a30051b63985267", null ],
+        [ "Compliant", "InteractionMode_8h.html#a578430ea8ef439aa8f8d50d09c9276caa952358fc53c0167a1ea7354f338ed5af", null ],
+        [ "Unknown", "InteractionMode_8h.html#a578430ea8ef439aa8f8d50d09c9276caa88183b946cc5f0e8c96b2e66e1c74a7e", null ]
+      ] ],
       [ "JointType", "JointType_8h.html#a8f819ea6be000a2661aed417ea33e47f", [
         [ "REVOLUTE", "JointType_8h.html#a8f819ea6be000a2661aed417ea33e47fa06ec593fa63e118e8d2d0fd58c223acf", null ],
         [ "PRISMATIC", "JointType_8h.html#a8f819ea6be000a2661aed417ea33e47faace8e17dd1560c692929800de207e902", null ]
@@ -366,7 +371,9 @@ var namespaceBipedalLocomotion =
       [ "constructRDGBSensorClient", "YarpHelper_8h.html#a90efd8763c28720edded7499b94b9753", null ],
       [ "constructBatteryClient", "YarpHelper_8h.html#ab9e4417668007269fe7388bcd88f63c4", null ],
       [ "fromYarpControlMode", "YarpHelper_8h.html#ab1bd2a252e3849515a8e7008b615e1fb", null ],
-      [ "toYarpControlMode", "YarpHelper_8h.html#aba188e4fef924bede2a0da8e19952092", null ]
+      [ "toYarpControlMode", "YarpHelper_8h.html#aba188e4fef924bede2a0da8e19952092", null ],
+      [ "fromYarpInteractionMode", "YarpHelper_8h.html#ae5572912b9946173cdfcad4dbee1652e", null ],
+      [ "toYarpInteractionMode", "YarpHelper_8h.html#a3d52d444021de78d9f20e3eebffe7362", null ]
     ] ],
     [ "SimplifiedModelControllers", null, [
       [ "CoMZMPControllerInput", "structBipedalLocomotion_1_1SimplifiedModelControllers_1_1CoMZMPControllerInput.html", "structBipedalLocomotion_1_1SimplifiedModelControllers_1_1CoMZMPControllerInput" ],
