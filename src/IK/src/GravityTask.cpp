@@ -187,25 +187,22 @@ bool GravityTask::update()
 bool GravityTask::setDesiredGravityDirectionInTargetFrame(
     const Eigen::Ref<const Eigen::Vector3d> desiredGravityDirection)
 {
-    m_desiredZDirectionBody = desiredGravityDirection;
-    m_desiredZDirectionBody.normalize();
-    m_isSetPointSetAtLeastOnce = true;
-    return true;
+    return setSetPoint(desiredGravityDirection, m_feedForwardBody);
 }
 
 bool GravityTask::setFeedForwardVelocityInTargetFrame(
     const Eigen::Ref<const Eigen::Vector3d> feedforwardVelocity)
 {
-    m_feedForwardBody = feedforwardVelocity;
-    m_isSetPointSetAtLeastOnce = true;
-    return true;
+    return setSetPoint(m_desiredZDirectionBody, feedforwardVelocity);
 }
 
 bool GravityTask::setSetPoint(const Eigen::Ref<const Eigen::Vector3d> desiredGravityDirection,
                               const Eigen::Ref<const Eigen::Vector3d> feedforwardVelocity)
 {
-    m_isSetPointSetAtLeastOnce = setDesiredGravityDirectionInTargetFrame(desiredGravityDirection)
-                                 && setFeedForwardVelocityInTargetFrame(feedforwardVelocity);
+    m_desiredZDirectionBody = desiredGravityDirection;
+    m_desiredZDirectionBody.normalize();
+    m_feedForwardBody = feedforwardVelocity;
+    m_isSetPointSetAtLeastOnce = true;
 
     return m_isSetPointSetAtLeastOnce;
 }
