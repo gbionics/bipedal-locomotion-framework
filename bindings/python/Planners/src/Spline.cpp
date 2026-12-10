@@ -12,9 +12,9 @@
 #include <pybind11/pybind11.h>
 #include <pybind11/stl.h>
 
-#include <BipedalLocomotion/Planners/CubicSpline.h>
-#include <BipedalLocomotion/Planners/QuinticSpline.h>
-#include <BipedalLocomotion/Planners/Spline.h>
+#include <BipedalLocomotion/Math/CubicSpline.h>
+#include <BipedalLocomotion/Math/QuinticSpline.h>
+#include <BipedalLocomotion/Math/Spline.h>
 
 #include <BipedalLocomotion/bindings/Planners/Spline.h>
 #include <BipedalLocomotion/bindings/System/Advanceable.h>
@@ -31,19 +31,24 @@ struct PySplineState : public BipedalLocomotion::Math::TrajectoryPoint<Eigen::Ve
     using BipedalLocomotion::Math::TrajectoryPoint<Eigen::VectorXd>::TrajectoryPoint;
 };
 
-struct PySpline : public BipedalLocomotion::Planners::Spline
+// The deprecated BipedalLocomotion::Planners spline aliases refer to these Math types.
+using Spline = BipedalLocomotion::Math::Spline<Eigen::VectorXd>;
+using CubicSpline = BipedalLocomotion::Math::CubicSpline<Eigen::VectorXd>;
+using QuinticSpline = BipedalLocomotion::Math::QuinticSpline<Eigen::VectorXd>;
+
+struct PySpline : public Spline
 {
-    using BipedalLocomotion::Planners::Spline::Spline;
+    using Spline::Spline;
 };
 
-struct PyCubicSpline : public BipedalLocomotion::Planners::CubicSpline
+struct PyCubicSpline : public CubicSpline
 {
-    using BipedalLocomotion::Planners::CubicSpline::CubicSpline;
+    using CubicSpline::CubicSpline;
 };
 
-struct PyQuinticSpline : public BipedalLocomotion::Planners::QuinticSpline
+struct PyQuinticSpline : public QuinticSpline
 {
-    using BipedalLocomotion::Planners::QuinticSpline::QuinticSpline;
+    using QuinticSpline::QuinticSpline;
 };
 
 void CreateSpline(pybind11::module& module)
@@ -61,14 +66,33 @@ void CreateSpline(pybind11::module& module)
         }));
 
     py::class_<PySpline, //
-               BipedalLocomotion::Planners::Spline>(module, "Spline");
+               Spline>(module, "Spline");
 }
 
 void CreateCubicSpline(pybind11::module& module)
 {
     namespace py = ::pybind11;
+
+    // The deprecated Python API intentionally exposes these deprecated C++ methods.
+#if defined(_MSC_VER)
+#pragma warning(push)
+#pragma warning(disable : 4996)
+#elif defined(__GNUC__)
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Wdeprecated-declarations"
+#endif
+    const auto setFinalConditions
+        = py::overload_cast<Eigen::Ref<const Eigen::VectorXd>>(&CubicSpline::setFinalConditions);
+    const auto setInitialConditions
+        = py::overload_cast<Eigen::Ref<const Eigen::VectorXd>>(&CubicSpline::setInitialConditions);
+#if defined(_MSC_VER)
+#pragma warning(pop)
+#elif defined(__GNUC__)
+#pragma GCC diagnostic pop
+#endif
+
     py::class_<PyCubicSpline, //
-               BipedalLocomotion::Planners::CubicSpline>(module, "CubicSpline")
+               CubicSpline>(module, "CubicSpline")
         .def(py::init([]() {
             PyErr_WarnEx(PyExc_DeprecationWarning,
                          "bipedal_locomotion.planners.CubicSpline is deprecated, use "
@@ -76,21 +100,15 @@ void CreateCubicSpline(pybind11::module& module)
                          1);
             return std::make_unique<PyCubicSpline>();
         }))
-        .def("set_final_conditions",
-             py::overload_cast<Eigen::Ref<const Eigen::VectorXd>>(
-                 &BipedalLocomotion::Planners::CubicSpline::setFinalConditions),
-             py::arg("velocity"))
-        .def("set_initial_conditions",
-             py::overload_cast<Eigen::Ref<const Eigen::VectorXd>>(
-                 &BipedalLocomotion::Planners::CubicSpline::setInitialConditions),
-             py::arg("velocity"));
+        .def("set_final_conditions", setFinalConditions, py::arg("velocity"))
+        .def("set_initial_conditions", setInitialConditions, py::arg("velocity"));
 }
 
 void CreateQuinticSpline(pybind11::module& module)
 {
     namespace py = ::pybind11;
     py::class_<PyQuinticSpline, //
-               BipedalLocomotion::Planners::QuinticSpline>(module, "QuinticSpline")
+               QuinticSpline>(module, "QuinticSpline")
         .def(py::init([]() {
             PyErr_WarnEx(PyExc_DeprecationWarning,
                          "bipedal_locomotion.planners.QuinticSpline is deprecated, use "
