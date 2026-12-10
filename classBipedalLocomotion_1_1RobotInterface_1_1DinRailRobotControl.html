@@ -146,6 +146,18 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a3b2202e5c2e124ef57ce749421516473"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1DinRailRobotControl.html#a3b2202e5c2e124ef57ce749421516473">setReferences</a> (Eigen::Ref&lt; const Eigen::VectorXd &gt; position, Eigen::Ref&lt; const Eigen::VectorXd &gt; velocity, Eigen::Ref&lt; const Eigen::VectorXd &gt; torque, Eigen::Ref&lt; const Eigen::VectorXd &gt; stiffness, Eigen::Ref&lt; const Eigen::VectorXd &gt; damping, const <a class="el" href="ControlMode_8h.html#a8dc067a557a734ecd2ebba68a1188f82">RobotInterface::ControlMode</a> &amp;controlMode, const std::vector&lt; <a class="el" href="InteractionMode_8h.html#a578430ea8ef439aa8f8d50d09c9276ca">RobotInterface::InteractionMode</a> &gt; &amp;interactionModes)</td></tr>
 <tr class="memdesc:a3b2202e5c2e124ef57ce749421516473"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set joint references for all controlled joints identified by their InteractionMode.  <a href="classBipedalLocomotion_1_1RobotInterface_1_1DinRailRobotControl.html#a3b2202e5c2e124ef57ce749421516473">More...</a><br /></td></tr>
 <tr class="separator:a3b2202e5c2e124ef57ce749421516473"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a599fac692d072cb031c097b26d65f3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1DinRailRobotControl.html#a0a599fac692d072cb031c097b26d65f3">setReferences</a> (Eigen::Ref&lt; const Eigen::VectorXd &gt; desiredJointValues, const std::vector&lt; <a class="el" href="ControlMode_8h.html#a8dc067a557a734ecd2ebba68a1188f82">RobotInterface::ControlMode</a> &gt; &amp;controlModes, std::optional&lt; Eigen::Ref&lt; const Eigen::VectorXd &gt;&gt; currentJointValues={}) final</td></tr>
+<tr class="memdesc:a0a599fac692d072cb031c097b26d65f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the desired reference.  <a href="classBipedalLocomotion_1_1RobotInterface_1_1DinRailRobotControl.html#a0a599fac692d072cb031c097b26d65f3">More...</a><br /></td></tr>
+<tr class="separator:a0a599fac692d072cb031c097b26d65f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a96d65d7ae141dbf371bbb31994be7564"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1DinRailRobotControl.html#a96d65d7ae141dbf371bbb31994be7564">setReferences</a> (Eigen::Ref&lt; const Eigen::VectorXd &gt; desiredJointValues, const <a class="el" href="ControlMode_8h.html#a8dc067a557a734ecd2ebba68a1188f82">RobotInterface::ControlMode</a> &amp;mode, std::optional&lt; Eigen::Ref&lt; const Eigen::VectorXd &gt;&gt; currentJointValues={}) final</td></tr>
+<tr class="memdesc:a96d65d7ae141dbf371bbb31994be7564"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the desired reference.  <a href="classBipedalLocomotion_1_1RobotInterface_1_1DinRailRobotControl.html#a96d65d7ae141dbf371bbb31994be7564">More...</a><br /></td></tr>
+<tr class="separator:a96d65d7ae141dbf371bbb31994be7564"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad12f797e0734d785367499d4aac5fd98"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1DinRailRobotControl.html#ad12f797e0734d785367499d4aac5fd98">setReferences</a> (Eigen::Ref&lt; const Eigen::VectorXd &gt; desiredJointValues, const std::vector&lt; int &gt; &amp;jointIndices, const <a class="el" href="ControlMode_8h.html#a8dc067a557a734ecd2ebba68a1188f82">RobotInterface::ControlMode</a> &amp;controlMode, std::optional&lt; Eigen::Ref&lt; const Eigen::VectorXd &gt;&gt; currentJointValues={}) final</td></tr>
+<tr class="memdesc:ad12f797e0734d785367499d4aac5fd98"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the desired reference for a subset of joints identified by their indices.  <a href="classBipedalLocomotion_1_1RobotInterface_1_1DinRailRobotControl.html#ad12f797e0734d785367499d4aac5fd98">More...</a><br /></td></tr>
+<tr class="separator:ad12f797e0734d785367499d4aac5fd98"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ee40eb68c52500bbfe6e2a9b1087ef2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1DinRailRobotControl.html#a2ee40eb68c52500bbfe6e2a9b1087ef2">setReferences</a> (Eigen::Ref&lt; const Eigen::VectorXd &gt; desiredJointValues, const std::vector&lt; std::string &gt; &amp;jointNames, const <a class="el" href="ControlMode_8h.html#a8dc067a557a734ecd2ebba68a1188f82">RobotInterface::ControlMode</a> &amp;controlMode, std::optional&lt; Eigen::Ref&lt; const Eigen::VectorXd &gt;&gt; currentJointValues={}) final</td></tr>
+<tr class="memdesc:a2ee40eb68c52500bbfe6e2a9b1087ef2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the desired reference for a subset of joints identified by their names.  <a href="classBipedalLocomotion_1_1RobotInterface_1_1DinRailRobotControl.html#a2ee40eb68c52500bbfe6e2a9b1087ef2">More...</a><br /></td></tr>
+<tr class="separator:a2ee40eb68c52500bbfe6e2a9b1087ef2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classBipedalLocomotion_1_1RobotInterface_1_1YarpRobotControl"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classBipedalLocomotion_1_1RobotInterface_1_1YarpRobotControl')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1YarpRobotControl.html">BipedalLocomotion::RobotInterface::YarpRobotControl</a></td></tr>
 <tr class="memitem:a3d42952c6150c8865f0fb59d68067db7 inherit pub_methods_classBipedalLocomotion_1_1RobotInterface_1_1YarpRobotControl"><td class="memItemLeft" align="right" valign="top"><a id="a3d42952c6150c8865f0fb59d68067db7"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBipedalLocomotion_1_1RobotInterface_1_1YarpRobotControl.html#a3d42952c6150c8865f0fb59d68067db7">YarpRobotControl</a> ()</td></tr>
@@ -513,7 +525,7 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>weak_ptr</b> = std::
 </div>
 </div>
 <a id="a3b2202e5c2e124ef57ce749421516473"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3b2202e5c2e124ef57ce749421516473">&#9670;&nbsp;</a></span>setReferences()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b2202e5c2e124ef57ce749421516473">&#9670;&nbsp;</a></span>setReferences() <span class="overload">[1/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -583,6 +595,144 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>weak_ptr</b> = std::
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>True on success, false if any interaction mode is not found or inputs are inconsistent. </dd></dl>
+
+</div>
+</div>
+<a id="a0a599fac692d072cb031c097b26d65f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a599fac692d072cb031c097b26d65f3">&#9670;&nbsp;</a></span>setReferences() <span class="overload">[2/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool YarpRobotControl::setReferences</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">final</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the desired reference. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">desiredJointValues</td><td>desired joint values. </td></tr>
+    <tr><td class="paramname">controlModes</td><td>vector containing the control mode for each joint. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>True/False in case of success/failure. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>In case of position control the values has to be expressed in rad, in case of velocity control in rad/s. If the robot is controlled in torques, the desired joint values are expressed in Nm. If the robot is controlled in PWM, the desired joint values are between -100 and 100. </dd></dl>
+<dl class="section warning"><dt>Warning</dt><dd>At the current stage only revolute joints are supported. </dd></dl>
+
+</div>
+</div>
+<a id="a96d65d7ae141dbf371bbb31994be7564"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a96d65d7ae141dbf371bbb31994be7564">&#9670;&nbsp;</a></span>setReferences() <span class="overload">[3/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool YarpRobotControl::setReferences</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">final</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the desired reference. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">desiredJointValues</td><td>desired joint values. </td></tr>
+    <tr><td class="paramname">controlMode</td><td>a control mode for all the joints. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>True/False in case of success/failure. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>In case of position control the values has to be expressed in rad, in case of velocity control in rad/s. If the robot is controlled in torques, the desired joint values are expressed in Nm. If the robot is controlled in PWM, the desired joint values are between -100 and 100. </dd></dl>
+<dl class="section warning"><dt>Warning</dt><dd>Call this function if you want to control all the joint with the same control mode. Otherwise call setReferences(Eigen::Ref&lt;const Eigen::VectorXd&gt;, const std::vector&lt;RobotInterface::ControlMode&gt;&amp;). </dd></dl>
+
+</div>
+</div>
+<a id="ad12f797e0734d785367499d4aac5fd98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad12f797e0734d785367499d4aac5fd98">&#9670;&nbsp;</a></span>setReferences() <span class="overload">[4/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool YarpRobotControl::setReferences</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">final</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the desired reference for a subset of joints identified by their indices. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">desiredJointValues</td><td>desired joint values for the subset (size must match jointIndices). </td></tr>
+    <tr><td class="paramname">jointIndices</td><td>indices of the joints to control (into the full joint list). </td></tr>
+    <tr><td class="paramname">controlMode</td><td>control mode for all the subset joints. </td></tr>
+    <tr><td class="paramname">currentJointValues</td><td>current joint values for the subset (same size as desiredJointValues). If not provided, the values are read from the hardware. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>True/False in case of success/failure. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>In case of position control the values have to be expressed in rad, in case of velocity control in rad/s. If the robot is controlled in torques, the desired joint values are expressed in Nm. </dd></dl>
+
+</div>
+</div>
+<a id="a2ee40eb68c52500bbfe6e2a9b1087ef2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ee40eb68c52500bbfe6e2a9b1087ef2">&#9670;&nbsp;</a></span>setReferences() <span class="overload">[5/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool YarpRobotControl::setReferences</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">final</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the desired reference for a subset of joints identified by their names. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">desiredJointValues</td><td>desired joint values for the subset (size must match jointNames). </td></tr>
+    <tr><td class="paramname">jointNames</td><td>names of the joints to control. </td></tr>
+    <tr><td class="paramname">controlMode</td><td>control mode for all the subset joints. </td></tr>
+    <tr><td class="paramname">currentJointValues</td><td>current joint values for the subset (same size as desiredJointValues). If not provided, the values are read from the hardware. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>True/False in case of success/failure. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>In case of position control the values have to be expressed in rad, in case of velocity control in rad/s. If the robot is controlled in torques, the desired joint values are expressed in Nm. </dd></dl>
 
 </div>
 </div>
