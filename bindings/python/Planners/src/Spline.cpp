@@ -72,25 +72,6 @@ void CreateSpline(pybind11::module& module)
 void CreateCubicSpline(pybind11::module& module)
 {
     namespace py = ::pybind11;
-
-    // The deprecated Python API intentionally exposes these deprecated C++ methods.
-#if defined(_MSC_VER)
-#pragma warning(push)
-#pragma warning(disable : 4996)
-#elif defined(__GNUC__)
-#pragma GCC diagnostic push
-#pragma GCC diagnostic ignored "-Wdeprecated-declarations"
-#endif
-    const auto setFinalConditions
-        = py::overload_cast<Eigen::Ref<const Eigen::VectorXd>>(&CubicSpline::setFinalConditions);
-    const auto setInitialConditions
-        = py::overload_cast<Eigen::Ref<const Eigen::VectorXd>>(&CubicSpline::setInitialConditions);
-#if defined(_MSC_VER)
-#pragma warning(pop)
-#elif defined(__GNUC__)
-#pragma GCC diagnostic pop
-#endif
-
     py::class_<PyCubicSpline, //
                CubicSpline>(module, "CubicSpline")
         .def(py::init([]() {
@@ -99,9 +80,7 @@ void CreateCubicSpline(pybind11::module& module)
                          "bipedal_locomotion.math.CubicSpline instead.",
                          1);
             return std::make_unique<PyCubicSpline>();
-        }))
-        .def("set_final_conditions", setFinalConditions, py::arg("velocity"))
-        .def("set_initial_conditions", setInitialConditions, py::arg("velocity"));
+        }));
 }
 
 void CreateQuinticSpline(pybind11::module& module)
