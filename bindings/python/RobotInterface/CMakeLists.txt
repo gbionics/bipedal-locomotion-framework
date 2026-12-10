@@ -59,10 +59,15 @@ if(TARGET BipedalLocomotion::RobotInterface
       include(FetchContent)
       FetchContent_Declare(
         cvnp
-        # Temporary use a fork until https://github.com/pthom/cvnp/pull/20 is merged
-        GIT_REPOSITORY https://github.com/traversaro/cvnp
-        GIT_TAG        08af05fe536daa692c75c15a437be900d3b3bc0f
+        GIT_REPOSITORY https://github.com/pthom/cvnp
+        GIT_TAG        7a79541431671030a817c4fa2a3c511d8b6af904
         )
+      # cvnp requires CMake 3.6, which makes recent CMake versions warn that compatibility
+      # with CMake < 3.10 is deprecated. This only affects the current directory scope.
+      if(NOT DEFINED CMAKE_POLICY_VERSION_MINIMUM
+          OR CMAKE_POLICY_VERSION_MINIMUM VERSION_LESS 3.10)
+        set(CMAKE_POLICY_VERSION_MINIMUM 3.10)
+      endif()
       FetchContent_MakeAvailable(cvnp)
       set(cvnp_target_link cvnp)
     endif()
