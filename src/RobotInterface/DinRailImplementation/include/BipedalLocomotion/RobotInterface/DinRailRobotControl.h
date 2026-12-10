@@ -49,7 +49,8 @@ class DinRailRobotControl : public YarpRobotControl
     std::unique_ptr<Impl> m_pimpl;
 
 public:
-    // using YarpRobotControl::setReferences;
+    // The setReferences overload declared below would otherwise hide the base class ones.
+    using YarpRobotControl::setReferences;
 
     /**
      * Constructor.
